@@ -5,7 +5,7 @@ The absolute first thing you must know about the beautiful world of Skyrim moddi
 
 Links for all of them:
 
-*For Nexus Mods links, go ahead and go to the "Files" section and download them **manually** (at least SkyUI for now). 
+For Nexus Mods links, go ahead and go to the "Files" section and download them **manually** (at least SkyUI for now). 
 
 Mod Organizer - http://www.nexusmods.com/skyrim/mods/1334/? (Go ahead and download the **installer**).
 
